@@ -75,3 +75,15 @@ u'new_chat_member':
 }
 }
 ```
+
+---
+
+Encaminhamento de mensagens
+
+Extraído de <https://github.com/python-telegram-bot/python-telegram-bot/wiki/Code-snippets#exclude-forwarded-channel-posts-in-discussion-groups-from-messagehandlers>:
+
+If you're using MessageHandlers and do not want them to respond to the channel posts automatically forwarded to the discussion group linked to your channel, you can use this filter in your MessageHandler:
+
+    ~ Filters.user(777000)
+
+`777000` is the user id of the Telegram Service Messages chat, that also gives you your login codes and in this case will be the originator of the forwarded channel post.
