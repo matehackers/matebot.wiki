@@ -1,3 +1,5 @@
+## Adicionar / remover pessoas do grupo
+
 Para facilitar o desenvolvimento: json que o robô recebe quando alguém é adicionado e removido no grupo
 
 ```
@@ -78,7 +80,7 @@ u'new_chat_member':
 
 ---
 
-Encaminhamento de mensagens
+## Encaminhamento de mensagens
 
 Extraído de <https://github.com/python-telegram-bot/python-telegram-bot/wiki/Code-snippets#exclude-forwarded-channel-posts-in-discussion-groups-from-messagehandlers>:
 
